@@ -398,6 +398,34 @@ body {
 
 .svged__actions { display: flex; gap: 8px; justify-content: flex-end; }
 
+/* ── Jraw embed modal ────────────────── */
+.modal-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(36,48,68,.4);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 50;
+}
+.modal-backdrop[hidden] { display: none; }
+.modal {
+  display: flex; flex-direction: column;
+  width: min(920px, 94vw); height: min(680px, 90vh);
+  border-radius: var(--radius); overflow: hidden;
+}
+.modal__bar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--pane-border);
+  gap: 10px;
+}
+.modal__bar-actions { display: flex; align-items: center; gap: 8px; }
+.jraw-url {
+  width: 260px; max-width: 40vw;
+  border: 1px solid var(--pane-border); border-radius: 7px;
+  padding: 4px 8px; font: 12px var(--font-ui); color: var(--ink);
+}
+.modal iframe { flex: 1; border: none; width: 100%; background: var(--bg); }
+.modal__hint { font-size: 12px; color: var(--ink-soft); padding: 6px 12px; }
+
 /* ── Toasts ──────────────────────────────── */
 .toast-host {
   position: fixed;
